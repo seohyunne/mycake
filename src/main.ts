@@ -38,7 +38,7 @@ function swatches(kind: 'base' | 'pen'): string {
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <header class="site-header">
-    <a class="brand" href="./" aria-label="Little Cream 홈"><img src="/favicon.svg" width="37" height="37" alt=""/><span>little cream<span class="brand-dot">.</span></span></a>
+    <a class="brand" href="./" aria-label="Little Cream 홈"><img src="${import.meta.env.BASE_URL}favicon.svg" width="37" height="37" alt=""/><span>little cream<span class="brand-dot">.</span></span></a>
     <span class="header-note">레터링 케이크 메이커</span>
     <button class="help-button" id="help">${icon('help')}<span>사용 방법</span></button>
   </header>
