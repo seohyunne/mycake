@@ -14,7 +14,7 @@ export const palette = [
 ];
 export const creamPalette = palette.map(item => ({ ...item, color: mixWhite(item.color, 0.35) }));
 export const tools: { id: ToolId; name: string; description: string; radius: number }[] = [
-  { id: 'piping', name: '짤주머니', description: '굵은 크림', radius: 15 },
+  { id: 'piping', name: '짤주머니', description: '굵은 크림', radius: 30 },
   { id: 'deco', name: '데코펜', description: '가는 글씨·그림', radius: 3 },
 ];
 export function createToolState(): ToolState {

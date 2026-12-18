@@ -58,7 +58,7 @@ describe('decoration tools', () => {
   it('starts with a thick piping bag and switches to a thin decoration pen', () => {
     const state = createToolState();
     const piping = brushFor(state);
-    expect(piping.radius).toBe(15);
+    expect(piping.radius).toBe(30);
     selectTool(state, 'deco');
     expect(brushFor(state).radius).toBe(3);
     selectTool(state, 'piping');
